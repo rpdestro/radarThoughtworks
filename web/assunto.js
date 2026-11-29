@@ -38,9 +38,19 @@ async function showFicha() {
   }
 
   document.title = `${ficha.nome} | RadarTech`;
-  for (const id of ["nome", "explicacao", "detalhe", "exemplo", "trecho", "contexto", "aplicacao", "validacao", "quandoUsar", "pontoAtencao", "lembrete"]) {
+  for (const id of ["nome", "explicacao", "detalhe", "quandoUsar", "pontoAtencao", "lembrete"]) {
     get(id).textContent = ficha[id];
   }
+  get("exemplo").textContent = ficha.exemplo ?? ficha.contexto;
+  if (ficha.trecho) {
+    get("trecho").textContent = ficha.trecho;
+    get("exemplo-codigo").hidden = false;
+  }
+  if (ficha.aplicacao && ficha.validacao) {
+    for (const id of ["contexto", "aplicacao", "validacao"]) get(id).textContent = ficha[id];
+    get("situacao").hidden = false;
+  }
+  if (item.ring === "Cautela") get("rotulo-uso").textContent = "Quando observar?";
   get("metadados").textContent = `${item.quadrant} · ${item.ring} · Volume 35`;
   get("fontes").append(sourceLink("VER NO PDF OFICIAL ↗", official.href));
   if (ficha.fonteComplementar) get("fontes").append(sourceLink(...ficha.fonteComplementar));

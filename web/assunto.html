@@ -33,13 +33,13 @@
         </section>
         <section class="ficha-quadro ficha-pratica" aria-labelledby="exemplo-titulo">
           <h2 id="exemplo-titulo">Como funciona na prática?</h2>
-          <ol id="fluxo" class="ficha-fluxo"></ol>
           <p id="exemplo"></p>
-          <pre><code id="trecho"></code></pre>
+          <ol id="fluxo" class="ficha-fluxo"></ol>
+          <pre id="exemplo-codigo" hidden><code id="trecho"></code></pre>
         </section>
         <div class="ficha-criterios">
           <section class="ficha-quadro ficha-uso" aria-labelledby="uso-titulo">
-            <h2 id="uso-titulo"><span aria-hidden="true">✓</span> Quando vale usar?</h2>
+            <h2 id="uso-titulo"><span aria-hidden="true">✓</span> <span id="rotulo-uso">Quando vale usar?</span></h2>
             <p id="quandoUsar"></p>
           </section>
           <section class="ficha-quadro ficha-atencao" aria-labelledby="atencao-titulo">
@@ -48,7 +48,7 @@
           </section>
         </div>
       </div>
-      <section class="ficha-quadro ficha-situacao" aria-labelledby="situacao-titulo">
+      <section class="ficha-quadro ficha-situacao" id="situacao" aria-labelledby="situacao-titulo" hidden>
         <h2 id="situacao-titulo">Como uma equipe aplicaria?</h2>
         <p class="ficha-meta">Cenário ilustrativo de trabalho.</p>
         <div class="ficha-etapas">

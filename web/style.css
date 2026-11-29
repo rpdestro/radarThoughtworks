@@ -96,7 +96,7 @@ footer{background:#101010;color:var(--muted);font-size:13px}
 .ficha-criterios{display:grid;gap:14px}
 .ficha-uso{background:#162922;border-top-color:#79d9ab}
 .ficha-atencao{background:#2a2417;border-top-color:#f5c064}
-.ficha-uso h2 span{color:#79d9ab}
+.ficha-uso h2 [aria-hidden]{color:#79d9ab}
 .ficha-atencao h2 span{color:#f5c064}
 .ficha summary{cursor:pointer;color:var(--orange)}
 .ficha details p{margin-top:8px}

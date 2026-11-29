@@ -27,7 +27,11 @@ function option(select, value, label = value) {
 function officialLink(text, url, className) {
   const node = element("a", text, className);
   const link = new URL(url);
-  if (link.protocol === "https:" && link.hostname === "www.thoughtworks.com") node.href = link.href;
+  if (link.protocol === "https:" && link.hostname === "www.thoughtworks.com") {
+    node.href = link.href;
+    node.target = "_blank";
+    node.rel = "noopener noreferrer";
+  }
   return node;
 }
 

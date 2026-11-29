@@ -82,3 +82,21 @@ footer{background:#101010;color:var(--muted);font-size:13px}
 .change-row:nth-of-type(even){background:#ffffff03}
 .change-row{padding-inline:9px}
 @media(max-width:550px){.catalog-toolbar{align-items:start;flex-wrap:wrap}.toolbar-actions{justify-content:flex-start}}
+
+.has-ficha::after{content:'→'}
+.ficha-link-label{color:var(--orange);font-size:13px;font-weight:700;margin-top:8px}
+.ficha{max-width:780px}
+.ficha h1{font-size:clamp(43px,7vw,78px);line-height:.99;margin:10px 0 14px}
+.ficha h2{font-size:clamp(28px,4vw,40px);line-height:1}
+.ficha section{margin-top:30px;border-top:1px solid var(--line);padding-top:20px}
+.ficha-meta,.ficha details,.ficha-fontes{color:var(--muted)}
+.ficha summary{cursor:pointer;color:var(--orange)}
+.ficha details p{margin-top:8px}
+.ficha pre{overflow:auto;padding:16px;background:#101010;border-left:3px solid var(--orange)}
+.ficha .ficha-desafio{background:var(--panel);border:1px solid var(--line);padding:18px}
+.ficha-alternativas{display:grid;gap:8px}
+.ficha-opcao{background:#121212;color:var(--white);border:1px solid var(--line);padding:9px 12px;text-align:left}
+.ficha-opcao:hover,.ficha-opcao[aria-pressed="true"]{border-color:var(--orange)}
+.ficha-feedback{margin:10px 0 0}
+.ficha-feedback:empty{margin:0}
+.ficha-fontes{margin-top:24px;padding:14px;background:none;font-size:14px}

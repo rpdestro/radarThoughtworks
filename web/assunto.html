@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141414">
+  <title>Ficha de assunto | RadarTech</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="fichas.js" defer></script>
+  <script src="assunto.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="./"><span class="brand-icon" aria-hidden="true">◈</span> Radar<span>Tech</span></a>
+      <a class="button small outline" id="voltar" href="./#tecnologias">← VOLTAR AO CATÁLOGO</a>
+    </div>
+  </header>
+  <main class="section wrap ficha">
+    <p id="estado" role="status">Carregando ficha…</p>
+    <article id="ficha" hidden>
+      <p class="eyebrow">FICHA DE APRENDIZAGEM · RADARTECH</p>
+      <h1 id="nome"></h1>
+      <p class="ficha-meta" id="metadados"></p>
+      <section aria-labelledby="explicacao-titulo">
+        <h2 id="explicacao-titulo">Em poucas palavras</h2>
+        <p id="explicacao"></p>
+        <details>
+          <summary>Entenda em mais detalhes</summary>
+          <p id="detalhe"></p>
+        </details>
+      </section>
+      <section aria-labelledby="exemplo-titulo">
+        <h2 id="exemplo-titulo">Na prática</h2>
+        <p id="exemplo"></p>
+        <pre><code id="trecho"></code></pre>
+      </section>
+      <section class="ficha-desafio" aria-labelledby="desafio-titulo">
+        <h2 id="desafio-titulo">Seu desafio</h2>
+        <p id="pergunta"></p>
+        <div class="ficha-alternativas" id="alternativas" role="group" aria-labelledby="pergunta"></div>
+        <p id="feedback" class="ficha-feedback" role="status"></p>
+      </section>
+      <footer class="ficha-fontes">
+        <p>Explicação, exemplo e desafio elaborados pelo RadarTech. Classificação publicada pela Thoughtworks.</p>
+        <div class="actions" id="fontes"></div>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>

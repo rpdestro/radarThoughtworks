@@ -81,14 +81,30 @@ function exportCatalog() {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
+function catalogLink(item) {
+  const ficha = selected().volume === 35 && fichas.find(ficha => ficha.nome === item.name);
+  if (!ficha) return officialLink("", item.url, "tech-card");
+
+  const card = element("a", "", "tech-card has-ficha");
+  const url = new URL("assunto.html", location.href);
+  url.searchParams.set("ficha", ficha.slug);
+  for (const id of ["search", "quadrant", "ring", "event-filter"]) {
+    const value = byId(id).value;
+    if (value) url.searchParams.set(queryFields[id], value);
+  }
+  card.href = url.href;
+  return card;
+}
+
 function renderCatalog() {
   const filtered = filteredItems();
   byId("clear").hidden = !["search", "quadrant", "ring"].some(id => byId(id).value);
   byId("export").disabled = !filtered.length;
   byId("results").textContent = filtered.length ? `Exibindo ${Math.min(limit, filtered.length)} de ${filtered.length} itens` : "Nenhuma tecnologia encontrada.";
   byId("catalog").replaceChildren(...filtered.slice(0, limit).map(item => {
-    const card = officialLink("", item.url, "tech-card");
+    const card = catalogLink(item);
     card.append(element("span", item.ring, "tag"), element("h3", item.name), element("p", item.quadrant));
+    if (card.classList.contains("has-ficha")) card.append(element("span", "Abrir ficha", "ficha-link-label"));
     return card;
   }));
   byId("more").hidden = limit >= filtered.length;
@@ -199,11 +215,12 @@ async function start() {
   });
   byId("export").addEventListener("click", exportCatalog);
   const filter = byId("event-filter");
-  filter.addEventListener("change", () => { renderChanges(); updateAddress(); });
+  filter.addEventListener("change", () => { renderChanges(); renderCatalog(); updateAddress(); });
   renderEdition();
   if ([...filter.options].some(option => option.value === params.get("mudanca"))) {
     filter.value = params.get("mudanca");
     renderChanges();
+    renderCatalog();
   }
   byId("load-status").hidden = true;
 }

@@ -38,7 +38,7 @@ async function showFicha() {
   }
 
   document.title = `${ficha.nome} | RadarTech`;
-  for (const id of ["nome", "explicacao", "detalhe", "exemplo", "trecho", "pergunta"]) {
+  for (const id of ["nome", "explicacao", "detalhe", "exemplo", "trecho", "contexto", "aplicacao", "validacao", "pergunta"]) {
     get(id).textContent = ficha[id];
   }
   get("metadados").textContent = `${item.quadrant} · ${item.ring} · Volume 35`;

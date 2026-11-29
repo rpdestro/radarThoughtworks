@@ -1,0 +1,4 @@
+__pycache__/
+radar.sqlite3*
+
+/dist/

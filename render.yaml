@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: radartech
+    runtime: static
+    buildCommand: 'true'
+    staticPublishPath: web

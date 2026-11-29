@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Acompanhe as tecnologias e recomendações do Thoughtworks Technology Radar.">
+  <title>RadarTech | Monitor de tecnologia</title>
+  <meta name="theme-color" content="#141414">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#tecnologias">Ir para as tecnologias</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#inicio"><span class="brand-icon" aria-hidden="true">◈</span> Radar<span>Tech</span></a>
+      <nav aria-label="Menu principal"><a href="#inicio">Visão geral</a><a href="#tecnologias">Tecnologias</a><a href="#mudancas">Mudanças</a></nav>
+      <a class="button small" href="https://www.thoughtworks.com/pt-br/radar">RADAR OFICIAL ↗</a>
+    </div>
+  </header>
+  <main id="inicio">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-content">
+        <p class="eyebrow">MONITOR DO THOUGHTWORKS TECHNOLOGY RADAR</p>
+        <h1 id="hero-title">RADAR<br><em>TECNOLÓGICO</em></h1>
+        <p class="intro">Explore tecnologias, acompanhe recomendações e veja o que muda entre as edições do Technology Radar.</p>
+        <p id="hero-edition" class="hero-edition" hidden></p>
+        <div class="actions"><a class="button" href="#tecnologias">EXPLORAR TECNOLOGIAS ↓</a><a class="button outline" href="#mudancas">VER MUDANÇAS</a></div>
+      </div>
+    </section>
+    <section class="section wrap" aria-labelledby="ring-title">
+      <div class="heading"><div><p class="eyebrow">RECOMENDAÇÕES OFICIAIS</p><h2 id="ring-title">O RADAR EM UM RELANCE</h2></div><label for="edition">Edição <select id="edition" disabled></select></label></div>
+      <p id="load-status" role="status">Carregando dados do Radar…</p>
+      <div id="rings" class="rings"></div>
+    </section>
+    <div class="metrics"><div class="wrap metrics-inner" id="metrics"></div></div>
+    <section id="tecnologias" class="section wrap" aria-labelledby="tech-title">
+      <p class="eyebrow">CATÁLOGO POR EDIÇÃO</p><h2 id="tech-title">EXPLORE AS TECNOLOGIAS</h2>
+      <div class="filters">
+        <label for="search">Buscar tecnologia<input type="search" id="search" placeholder="Ex. Temporal, OpenCode"></label>
+        <label for="quadrant">Quadrante<select id="quadrant"><option value="">Todos os quadrantes</option></select></label>
+        <label for="ring">Anel<select id="ring"><option value="">Todos os anéis</option></select></label>
+      </div>
+      <div class="catalog-toolbar">
+        <p id="results" class="count" aria-live="polite"></p>
+        <div class="toolbar-actions">
+          <button id="clear" type="button" class="text-button" hidden>Limpar filtros</button>
+          <button id="export" type="button" class="button small outline" disabled>EXPORTAR CSV ↓</button>
+        </div>
+      </div>
+      <div id="catalog" class="catalog"></div>
+      <button type="button" id="more" class="button outline" hidden>CARREGAR MAIS</button>
+    </section>
+    <section id="mudancas" class="change-section">
+      <div class="section wrap">
+        <div class="heading"><div><p class="eyebrow">HISTÓRICO DO RADAR</p><h2>O QUE MUDOU</h2></div><a class="button small outline" href="relatorio.md" download>BAIXAR RELATÓRIO ↓</a></div>
+        <label class="change-filter" for="event-filter" hidden>Tipo de mudança
+          <select id="event-filter"><option value="">Todos os tipos</option></select>
+        </label>
+        <p id="change-count" class="count" aria-live="polite"></p>
+        <div id="changes"></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><a class="brand" href="#inicio"><span class="brand-icon" aria-hidden="true">◈</span> Radar<span>Tech</span></a><p>Monitor independente com dados do Thoughtworks Technology Radar.</p><a href="https://www.thoughtworks.com/pt-br/radar/archive">Arquivo oficial ↗</a></div></footer>
+</body>
+</html>

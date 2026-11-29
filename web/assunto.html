@@ -22,37 +22,47 @@
       <p class="eyebrow">FICHA DE APRENDIZAGEM · RADARTECH</p>
       <h1 id="nome"></h1>
       <p class="ficha-meta" id="metadados"></p>
-      <section aria-labelledby="explicacao-titulo">
-        <h2 id="explicacao-titulo">Em poucas palavras</h2>
-        <p id="explicacao"></p>
-        <details>
-          <summary>Entenda em mais detalhes</summary>
-          <p id="detalhe"></p>
-        </details>
-      </section>
-      <section aria-labelledby="exemplo-titulo">
-        <h2 id="exemplo-titulo">Na prática</h2>
-        <p id="exemplo"></p>
-        <pre><code id="trecho"></code></pre>
-      </section>
-      <section aria-labelledby="situacao-titulo">
-        <h2 id="situacao-titulo">Uma situação de uso</h2>
+      <div class="ficha-grade">
+        <section class="ficha-quadro ficha-conceito" aria-labelledby="explicacao-titulo">
+          <h2 id="explicacao-titulo">O que é?</h2>
+          <p id="explicacao"></p>
+          <details>
+            <summary>Entenda em mais detalhes</summary>
+            <p id="detalhe"></p>
+          </details>
+        </section>
+        <section class="ficha-quadro ficha-pratica" aria-labelledby="exemplo-titulo">
+          <h2 id="exemplo-titulo">Como funciona na prática?</h2>
+          <ol id="fluxo" class="ficha-fluxo"></ol>
+          <p id="exemplo"></p>
+          <pre><code id="trecho"></code></pre>
+        </section>
+        <div class="ficha-criterios">
+          <section class="ficha-quadro ficha-uso" aria-labelledby="uso-titulo">
+            <h2 id="uso-titulo"><span aria-hidden="true">✓</span> Quando vale usar?</h2>
+            <p id="quandoUsar"></p>
+          </section>
+          <section class="ficha-quadro ficha-atencao" aria-labelledby="atencao-titulo">
+            <h2 id="atencao-titulo"><span aria-hidden="true">!</span> Ponto de atenção</h2>
+            <p id="pontoAtencao"></p>
+          </section>
+        </div>
+      </div>
+      <section class="ficha-quadro ficha-situacao" aria-labelledby="situacao-titulo">
+        <h2 id="situacao-titulo">Como uma equipe aplicaria?</h2>
         <p class="ficha-meta">Cenário ilustrativo de trabalho.</p>
-        <h3>O problema</h3>
-        <p id="contexto"></p>
-        <h3>Como a equipe aplica</h3>
-        <p id="aplicacao"></p>
-        <h3>Como verificar o resultado</h3>
-        <p id="validacao"></p>
+        <div class="ficha-etapas">
+          <div><h3>O problema</h3><p id="contexto"></p></div>
+          <div><h3>Como aplicar</h3><p id="aplicacao"></p></div>
+          <div><h3>Como verificar o resultado</h3><p id="validacao"></p></div>
+        </div>
       </section>
-      <section class="ficha-desafio" aria-labelledby="desafio-titulo">
-        <h2 id="desafio-titulo">Seu desafio</h2>
-        <p id="pergunta"></p>
-        <div class="ficha-alternativas" id="alternativas" role="group" aria-labelledby="pergunta"></div>
-        <p id="feedback" class="ficha-feedback" role="status"></p>
-      </section>
+      <aside class="ficha-lembrete" aria-labelledby="lembrete-titulo">
+        <h2 id="lembrete-titulo">Para lembrar</h2>
+        <p id="lembrete"></p>
+      </aside>
       <footer class="ficha-fontes">
-        <p>Explicação, exemplo e desafio elaborados pelo RadarTech. Classificação publicada pela Thoughtworks.</p>
+        <p>Explicações e exemplos elaborados pelo RadarTech. Classificação publicada pela Thoughtworks.</p>
         <div class="actions" id="fontes"></div>
       </footer>
     </article>

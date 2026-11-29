@@ -38,26 +38,21 @@ async function showFicha() {
   }
 
   document.title = `${ficha.nome} | RadarTech`;
-  for (const id of ["nome", "explicacao", "detalhe", "exemplo", "trecho", "contexto", "aplicacao", "validacao", "pergunta"]) {
+  for (const id of ["nome", "explicacao", "detalhe", "exemplo", "trecho", "contexto", "aplicacao", "validacao", "quandoUsar", "pontoAtencao", "lembrete"]) {
     get(id).textContent = ficha[id];
   }
   get("metadados").textContent = `${item.quadrant} · ${item.ring} · Volume 35`;
   get("fontes").append(sourceLink("VER NO PDF OFICIAL ↗", official.href));
   if (ficha.fonteComplementar) get("fontes").append(sourceLink(...ficha.fonteComplementar));
-  const options = ficha.alternativas.map(([label, feedback], index) => {
-    const button = document.createElement("button");
-    button.type = "button";
-    button.className = "ficha-opcao";
-    button.textContent = label;
-    button.setAttribute("aria-pressed", "false");
-    button.addEventListener("click", () => {
-      for (const option of options) option.setAttribute("aria-pressed", String(option === button));
-      const correct = index === ficha.correta;
-      get("feedback").textContent = `${correct ? "Acertou!" : "Tente outra opção."} ${feedback}`;
-    });
-    return button;
-  });
-  get("alternativas").replaceChildren(...options);
+  for (const [titulo, descricao] of ficha.fluxo) {
+    const etapa = document.createElement("li");
+    const rotulo = document.createElement("strong");
+    const texto = document.createElement("span");
+    rotulo.textContent = titulo;
+    texto.textContent = descricao;
+    etapa.append(rotulo, texto);
+    get("fluxo").append(etapa);
+  }
   get("estado").hidden = true;
   get("ficha").hidden = false;
 }

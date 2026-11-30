@@ -55,3 +55,11 @@ O Render disponibiliza o painel em um endereço público `onrender.com`. O site 
 
 - [Configuração de Static Sites](https://render.com/docs/static-sites)
 - [Configuração por Blueprint](https://render.com/docs/blueprint-spec)
+
+## 👨‍💻 Autor
+
+```
+Renato Pinheiro Destro
+renato.destro@gmail.com
+Auxiliar de Escritório / Prefeitura Municipal de Botucatu/SP
+```

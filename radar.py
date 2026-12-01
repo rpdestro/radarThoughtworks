@@ -50,6 +50,30 @@ def discover():
     return sorted(sources.items())[-2:]
 
 
+class ParseError(ValueError):
+    """O texto extraído do PDF não tem a estrutura esperada."""
+
+
+def ranges(numbers):
+    """Resume [1, 2, 3, 7] como "1–3, 7"."""
+    groups = []
+    for number in sorted(numbers):
+        if groups and number == groups[-1][1] + 1:
+            groups[-1][1] = number
+        else:
+            groups.append([number, number])
+    return ", ".join(str(a) if a == b else f"{a}–{b}" for a, b in groups) or "nenhum"
+
+
+def pdftotext_version():
+    try:
+        result = subprocess.run(["pdftotext", "-v"], capture_output=True, text=True, timeout=10)
+    except (OSError, subprocess.SubprocessError):
+        return "desconhecida"
+    first = (result.stderr or result.stdout).strip().splitlines()
+    return first[0] if first else "desconhecida"
+
+
 def parse_pdf(path, source):
     # O modo -raw do Poppler 26 remove os espaços dos títulos em negrito ("1.Sandboxingdeagentes");
     # o modo padrão preserva os títulos, mas intercala as colunas do índice.
@@ -59,7 +83,7 @@ def parse_pdf(path, source):
     cover = pages[0]
     edition = re.search(r"Volume\s+(\d+)\s*\n\s*([^\n]+)", cover, re.I)
     if not edition:
-        raise ValueError("Capa sem identificação do volume.")
+        raise ParseError(f"Capa sem identificação do volume ({pdftotext_version()}).")
     index_ids = []
     items = {}
     quadrant = None
@@ -78,13 +102,21 @@ def parse_pdf(path, source):
             number, name, ring = match.groups()
             number = int(number)
             if not quadrant or number in items:
-                raise ValueError("Seções duplicadas ou sem quadrante no PDF.")
+                raise ParseError(f"Artigo {number} duplicado ou sem quadrante na página {page_number} "
+                                 f"({pdftotext_version()}).")
             items[number] = {"name": " ".join(name.split()), "ring": ring,
                              "quadrant": quadrant, "url": f"{source}#page={page_number}"}
+    found = {item["quadrant"] for item in items.values()}
     if (not items or index_ids != sorted(items) or
-            sorted(items) != list(range(1, len(items) + 1)) or
-            {item["quadrant"] for item in items.values()} != set(QUADRANTS)):
-        raise ValueError("A lista de artigos diverge do índice. A edição não foi importada.")
+            sorted(items) != list(range(1, len(items) + 1)) or found != set(QUADRANTS)):
+        raise ParseError("\n".join([
+            "A lista de artigos diverge do índice. A edição não foi importada.",
+            f"Índice: {len(index_ids)} itens · Artigos reconhecidos: {len(items)}",
+            f"No índice, mas não reconhecidos: {ranges(set(index_ids) - set(items))}",
+            f"Reconhecidos, mas fora do índice: {ranges(set(items) - set(index_ids))}",
+            f"Quadrantes ausentes: {', '.join(q for q in QUADRANTS if q not in found) or 'nenhum'}",
+            f"Extrator: {pdftotext_version()}",
+        ]))
     return {"volume": int(edition[1]), "date": edition[2].strip(), "source": source,
             "items": list(items.values())}
 
@@ -181,7 +213,18 @@ def main():
                     continue
                 path = Path(directory) / "edition.pdf"
                 path.write_bytes(fetch(url, 35_000_000))
-                edition = parse_pdf(path, url)
+                try:
+                    edition = parse_pdf(path, url)
+                except ParseError as error:
+                    if expected not in known:
+                        raise
+                    # Edição já publicada: mantém os dados atuais e avisa, sem derrubar o workflow.
+                    message = f"Mantidos os dados já publicados do volume {expected}.\n{error}"
+                    print(message)
+                    if os.getenv("GITHUB_ACTIONS"):
+                        encoded = message.replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A")
+                        print(f"::warning title=Volume {expected} não pôde ser relido::{encoded}")
+                    continue
                 if edition["volume"] != expected:
                     raise ValueError("O volume do PDF diverge da URL oficial.")
                 imports.append(edition)

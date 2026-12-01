@@ -20,16 +20,18 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+      - name: Verificar a coleta e o histórico
+        run: python3 -m unittest discover -s tests
       - name: Instalar Poppler
         run: |
           sudo apt-get update
           sudo apt-get install -y poppler-utils
       - name: Coletar edições oficiais
-        run: python3 radar.py --restore-published
+        run: python3 radar.py
       - name: Publicar alterações
         shell: bash
         run: |
-          git add -- web/radar.json web/relatorio.md
+          git add -- 'data/volume-*.json' web/radar.json web/relatorio.md
           if git diff --cached --quiet; then
             echo "Os dados publicados já estão atualizados."
             exit 0

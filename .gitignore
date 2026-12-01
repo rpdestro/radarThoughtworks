@@ -1,4 +1,5 @@
 __pycache__/
 radar.sqlite3*
+/.radar.lock
 
 /dist/

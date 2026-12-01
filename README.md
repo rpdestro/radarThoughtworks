@@ -1,6 +1,6 @@
 # RadarTech
 
-Painel independente para acompanhar o Thoughtworks Technology Radar. Inclui os volumes 34 e 35, com 118 e 117 itens, respectivamente. A edição 34 foi inicializada a partir do índice do PDF oficial. A edição 35 foi extraída e validada com o PDF local em português.
+Painel independente para acompanhar o Thoughtworks Technology Radar. Inclui os volumes 34 e 35, com 118 e 117 itens, respectivamente. As duas edições têm como fonte os PDFs oficiais em português.
 
 ## Abrir o painel
 
@@ -20,22 +20,27 @@ Instale o Poppler para ter o comando `pdftotext` disponível. No Ubuntu, o pacot
 python3 radar.py
 ```
 
-O coletor consulta a página brasileira e o arquivo oficial, localiza os dois PDFs mais recentes em português e valida cada edição contra seu índice antes de importar. O SQLite guarda uma observação por volume e o painel consome o JSON exportado. A comparação exige volumes consecutivos. Os eventos de retorno usam a última aparição registrada e a classificação de um item ausente só pode ser consultada na edição em que ele apareceu. A identidade usa os nomes normalizados e os aliases registrados em `radar.py`.
+O coletor consulta a página brasileira e o arquivo oficial. Ele importa os volumes em português que faltam a partir do primeiro volume do histórico e avisa se alguma lacuna persistir. O índice do PDF precisa concordar com os artigos em número, anel e quadrante. Quando as páginas oficiais do mesmo volume estão disponíveis, a coleta também confere itens, títulos e classificações no HTML. Uma divergência interrompe a publicação. Uma página indisponível ou de outro volume gera um aviso, desde que o PDF passe na validação.
+
+O histórico versionado está em `data/volume-*.json`. O painel e o relatório são gerados a partir desses arquivos. A comparação exige volumes consecutivos e usa a última aparição registrada para identificar retornos. A identidade usa os nomes normalizados e os aliases registrados em `radar.py`.
+
+Para reconstruir os dados do site a partir do histórico local, execute `python3 radar.py --rebuild`. Esse comando dispensa Poppler e internet.
 
 Para reimportar o PDF local ou carregar um PDF baixado manualmente, informe sua URL oficial para que os links do painel apontem para as páginas corretas.
 
 ```bash
-python3 radar.py --pdf tr_technology_radar_vol_35_pt.pdf \
-  --source https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf
+python3 radar.py --pdf radar.pdf --source "$URL_OFICIAL_DO_PDF"
 ```
+
+Defina `URL_OFICIAL_DO_PDF` com o endereço HTTPS da edição. Em um ambiente sem internet, acrescente `--offline` para importar usando a validação do PDF. As fichas interativas existentes são conteúdo editorial do volume 35.
 
 ## Resumo por IA
 
-Configure `RADAR_AI_URL` com a URL completa de um endpoint compatível com Chat Completions, `RADAR_AI_MODEL` com o modelo e `RADAR_AI_KEY` se o provedor exigir uma chave. Execute a coleta no mesmo ambiente. A IA recebe os eventos e suas fontes, e as classificações registradas vêm dos PDFs oficiais. O SQLite reutiliza o resumo enquanto a lista de eventos da edição permanecer igual.
+Configure `RADAR_AI_URL` com a URL completa de um endpoint compatível com Chat Completions, `RADAR_AI_MODEL` com o modelo e `RADAR_AI_KEY` se o provedor exigir uma chave. Execute a coleta no mesmo ambiente. A IA recebe os eventos e suas fontes, e as classificações registradas vêm dos PDFs oficiais. O catálogo existente e o cache opcional em SQLite permitem reutilizar um resumo enquanto os eventos correspondentes permanecerem iguais.
 
 ## Atualização semanal no GitHub Actions
 
-O workflow **Atualizar Radar** roda toda segunda-feira às 11h17 UTC, 8h17 em São Paulo, pela branch padrão do repositório. Também pode ser iniciado em **Actions → Atualizar Radar → Run workflow**. A rotina restaura o histórico do catálogo publicado, instala o Poppler e executa o coletor. Quando a coleta termina com sucesso, o workflow envia um commit apenas se `web/radar.json` ou `web/relatorio.md` mudar.
+O workflow **Atualizar Radar** roda toda segunda-feira às 11h17 UTC, 8h17 em São Paulo, pela branch padrão do repositório. Também pode ser iniciado em **Actions → Atualizar Radar → Run workflow**. A rotina executa os testes, instala o Poppler e roda o coletor. Após uma coleta válida, o workflow publica no mesmo commit os volumes novos e as alterações em `web/radar.json` e `web/relatorio.md`.
 
 Em repositórios públicos, o GitHub pode desativar o agendamento após 60 dias sem atividade. Nesse caso, reative o workflow em **Actions**. Um repositório privado conectado ao Render também pode servir o painel por um link público. [Regras do agendamento](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/disable-and-enable-workflows)
 
@@ -51,7 +56,7 @@ O catálogo permite exportar a seleção atual em CSV. O endereço da página ac
 
 O arquivo `render.yaml` configura o RadarTech como **Static Site**. Conecte o repositório GitHub do projeto no Render por **New → Blueprint** e selecione a branch que contém o arquivo. Para configurar pelo formulário **New → Static Site**, use `true` em **Build Command** e `web` em **Publish Directory**.
 
-O Render disponibiliza o painel em um endereço público `onrender.com`. O site estático é servido por CDN e dispensa pings de manutenção do cron-job.org. A coleta do Radar é uma tarefa separada. Execute `python3 radar.py` num ambiente com acesso às fontes e publique as alterações em `web/radar.json` e `web/relatorio.md` na branch conectada para atualizar o painel.
+O Render disponibiliza o painel em um endereço público `onrender.com`. O site estático é servido por CDN e dispensa pings de manutenção do cron-job.org. Para uma atualização manual, execute `python3 radar.py` num ambiente com acesso às fontes e publique os arquivos de dados e os artefatos gerados na branch conectada.
 
 - [Configuração de Static Sites](https://render.com/docs/static-sites)
 - [Configuração por Blueprint](https://render.com/docs/blueprint-spec)

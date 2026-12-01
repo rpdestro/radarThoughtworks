@@ -1,0 +1,709 @@
+{
+  "volume": 35,
+  "date": "Novembro 2026",
+  "source": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf",
+  "items": [
+    {
+      "name": "Sandboxing de agentes",
+      "ring": "Adote",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=15"
+    },
+    {
+      "name": "Testes de mutação",
+      "ring": "Adote",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=15"
+    },
+    {
+      "name": "Mapeamento do caminho para produção",
+      "ring": "Adote",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=15"
+    },
+    {
+      "name": "Criptografia pós-quântica",
+      "ring": "Adote",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=16"
+    },
+    {
+      "name": "Revelação progressiva de contexto",
+      "ring": "Adote",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=16"
+    },
+    {
+      "name": "Modelagem de ameaças",
+      "ring": "Adote",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=16"
+    },
+    {
+      "name": "Marketplace de plugins para agentes",
+      "ring": "Experimente",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=17"
+    },
+    {
+      "name": "Bases de conhecimento mantidas por agentes",
+      "ring": "Experimente",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=17"
+    },
+    {
+      "name": "Ancorar agentes de programação a uma aplicação de referência",
+      "ring": "Experimente",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=17"
+    },
+    {
+      "name": "Harness de programação para agentes de propósito geral",
+      "ring": "Experimente",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=18"
+    },
+    {
+      "name": "Flywheel de feedback",
+      "ring": "Experimente",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=18"
+    },
+    {
+      "name": "Raciocínio sobre base de código ancorado em grafos",
+      "ring": "Experimente",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=19"
+    },
+    {
+      "name": "Grilling",
+      "ring": "Experimente",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=19"
+    },
+    {
+      "name": "Planos visuais interativos com agentes",
+      "ring": "Experimente",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=19"
+    },
+    {
+      "name": "Managed agents runtime",
+      "ring": "Experimente",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=19"
+    },
+    {
+      "name": "Modelos open-weight",
+      "ring": "Experimente",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=20"
+    },
+    {
+      "name": "Supervisão humana baseada no nível de risco",
+      "ring": "Experimente",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=20"
+    },
+    {
+      "name": "Harness que se autoaperfeiçoa",
+      "ring": "Experimente",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=21"
+    },
+    {
+      "name": "Modelos de linguagem de pequeno porte",
+      "ring": "Experimente",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=21"
+    },
+    {
+      "name": "Guardrails com estado",
+      "ring": "Experimente",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=22"
+    },
+    {
+      "name": "Subagentes para melhor gestão de contexto",
+      "ring": "Experimente",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=22"
+    },
+    {
+      "name": "Análise de fluxo tóxico para IA",
+      "ring": "Experimente",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=23"
+    },
+    {
+      "name": "Execuções agênticas autônomas noturnas",
+      "ring": "Experimente",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=23"
+    },
+    {
+      "name": "Responsabilidade de agentes no pipeline",
+      "ring": "Avalie",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=23"
+    },
+    {
+      "name": "Caixa de sugestões para agentes",
+      "ring": "Avalie",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=24"
+    },
+    {
+      "name": "Perfilamento de contexto",
+      "ring": "Avalie",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=24"
+    },
+    {
+      "name": "Enterprise harness",
+      "ring": "Avalie",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=25"
+    },
+    {
+      "name": "Modelos fundacionais para dados estruturados",
+      "ring": "Avalie",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=25"
+    },
+    {
+      "name": "Avaliação da qualidade do harness",
+      "ring": "Avalie",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=25"
+    },
+    {
+      "name": "Modelos de programação locais",
+      "ring": "Avalie",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=26"
+    },
+    {
+      "name": "MITRE ATLAS",
+      "ring": "Avalie",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=26"
+    },
+    {
+      "name": "Agentes de programação com contexto de produção",
+      "ring": "Avalie",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=26"
+    },
+    {
+      "name": "Chamada programática de ferramentas",
+      "ring": "Avalie",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=27"
+    },
+    {
+      "name": "Revisão semântica de textos editados por IA",
+      "ring": "Avalie",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=27"
+    },
+    {
+      "name": "Testes como dados em vez de testes como código",
+      "ring": "Avalie",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=27"
+    },
+    {
+      "name": "Inchaço de instruções para agentes",
+      "ring": "Cautela",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=28"
+    },
+    {
+      "name": "Rendição cognitiva a skills de agentes",
+      "ring": "Cautela",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=28"
+    },
+    {
+      "name": "Shadow IT acelerada por IA",
+      "ring": "Cautela",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=29"
+    },
+    {
+      "name": "Proliferação de documentação gerada por IA",
+      "ring": "Cautela",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=29"
+    },
+    {
+      "name": "Uso indiscriminado de modelos de ponta",
+      "ring": "Cautela",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=29"
+    },
+    {
+      "name": "Volume de código produzido como medida de produtividade",
+      "ring": "Cautela",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=30"
+    },
+    {
+      "name": "Teatro de supervisão humana",
+      "ring": "Cautela",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=30"
+    },
+    {
+      "name": "Meat proxy",
+      "ring": "Cautela",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=30"
+    },
+    {
+      "name": "Compressão ingênua de contexto",
+      "ring": "Cautela",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=31"
+    },
+    {
+      "name": "Pull requests empilhados",
+      "ring": "Cautela",
+      "quadrant": "Técnicas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=31"
+    },
+    {
+      "name": "VictoriaMetrics",
+      "ring": "Adote",
+      "quadrant": "Plataformas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=33"
+    },
+    {
+      "name": "Kafka share groups",
+      "ring": "Experimente",
+      "quadrant": "Plataformas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=33"
+    },
+    {
+      "name": "KServe",
+      "ring": "Experimente",
+      "quadrant": "Plataformas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=33"
+    },
+    {
+      "name": "LibreChat",
+      "ring": "Experimente",
+      "quadrant": "Plataformas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=34"
+    },
+    {
+      "name": "LiteLLM",
+      "ring": "Experimente",
+      "quadrant": "Plataformas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=34"
+    },
+    {
+      "name": "Microsoft Copilot Retrieval API",
+      "ring": "Experimente",
+      "quadrant": "Plataformas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=35"
+    },
+    {
+      "name": "Restate",
+      "ring": "Experimente",
+      "quadrant": "Plataformas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=35"
+    },
+    {
+      "name": "Talos Linux",
+      "ring": "Experimente",
+      "quadrant": "Plataformas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=35"
+    },
+    {
+      "name": "Temporal",
+      "ring": "Experimente",
+      "quadrant": "Plataformas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=36"
+    },
+    {
+      "name": "vCluster",
+      "ring": "Experimente",
+      "quadrant": "Plataformas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=36"
+    },
+    {
+      "name": "VictoriaLogs",
+      "ring": "Experimente",
+      "quadrant": "Plataformas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=36"
+    },
+    {
+      "name": "Agent Client Protocol (ACP)",
+      "ring": "Avalie",
+      "quadrant": "Plataformas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=37"
+    },
+    {
+      "name": "Agent Plugins",
+      "ring": "Avalie",
+      "quadrant": "Plataformas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=37"
+    },
+    {
+      "name": "agentgateway",
+      "ring": "Avalie",
+      "quadrant": "Plataformas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=37"
+    },
+    {
+      "name": "AWS DevOps Agent",
+      "ring": "Avalie",
+      "quadrant": "Plataformas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=38"
+    },
+    {
+      "name": "Claude Managed Agents",
+      "ring": "Avalie",
+      "quadrant": "Plataformas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=38"
+    },
+    {
+      "name": "Modelos de decisão",
+      "ring": "Avalie",
+      "quadrant": "Plataformas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=39"
+    },
+    {
+      "name": "KAITO",
+      "ring": "Avalie",
+      "quadrant": "Plataformas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=39"
+    },
+    {
+      "name": "llm-d",
+      "ring": "Avalie",
+      "quadrant": "Plataformas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=40"
+    },
+    {
+      "name": "Netris",
+      "ring": "Avalie",
+      "quadrant": "Plataformas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=40"
+    },
+    {
+      "name": "Omnigent",
+      "ring": "Avalie",
+      "quadrant": "Plataformas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=41"
+    },
+    {
+      "name": "VAST DataStore",
+      "ring": "Avalie",
+      "quadrant": "Plataformas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=41"
+    },
+    {
+      "name": "mise",
+      "ring": "Adote",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=43"
+    },
+    {
+      "name": "OpenAI Codex",
+      "ring": "Adote",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=43"
+    },
+    {
+      "name": "OpenCode",
+      "ring": "Adote",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=43"
+    },
+    {
+      "name": "Act",
+      "ring": "Experimente",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=44"
+    },
+    {
+      "name": "Agent Package Manager",
+      "ring": "Experimente",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=44"
+    },
+    {
+      "name": "ast-grep",
+      "ring": "Experimente",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=44"
+    },
+    {
+      "name": "Beads",
+      "ring": "Experimente",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=45"
+    },
+    {
+      "name": "Chaos Mesh",
+      "ring": "Experimente",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=45"
+    },
+    {
+      "name": "Cube Core",
+      "ring": "Experimente",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=45"
+    },
+    {
+      "name": "Figma Code Connect",
+      "ring": "Experimente",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=46"
+    },
+    {
+      "name": "FluxMarkdown",
+      "ring": "Experimente",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=46"
+    },
+    {
+      "name": "Git AI",
+      "ring": "Experimente",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=47"
+    },
+    {
+      "name": "Linear",
+      "ring": "Experimente",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=47"
+    },
+    {
+      "name": "mattpocock/skills",
+      "ring": "Experimente",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=47"
+    },
+    {
+      "name": "OpenSpec",
+      "ring": "Experimente",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=48"
+    },
+    {
+      "name": "OpenWiki",
+      "ring": "Experimente",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=48"
+    },
+    {
+      "name": "Pi (agente de programação)",
+      "ring": "Experimente",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=48"
+    },
+    {
+      "name": "Sourcebot",
+      "ring": "Experimente",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=49"
+    },
+    {
+      "name": "Timefold Solver",
+      "ring": "Experimente",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=49"
+    },
+    {
+      "name": "AgentsView",
+      "ring": "Avalie",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=49"
+    },
+    {
+      "name": "Apple container",
+      "ring": "Avalie",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=50"
+    },
+    {
+      "name": "Deepsec",
+      "ring": "Avalie",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=50"
+    },
+    {
+      "name": "DeepSeek Harness (DSH)",
+      "ring": "Avalie",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=50"
+    },
+    {
+      "name": "Entire CLI",
+      "ring": "Avalie",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=51"
+    },
+    {
+      "name": "FreeToken",
+      "ring": "Avalie",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=51"
+    },
+    {
+      "name": "GLM",
+      "ring": "Avalie",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=51"
+    },
+    {
+      "name": "Habit Hooks",
+      "ring": "Avalie",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=52"
+    },
+    {
+      "name": "Herdr",
+      "ring": "Avalie",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=52"
+    },
+    {
+      "name": "Hunk",
+      "ring": "Avalie",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=52"
+    },
+    {
+      "name": "nono.sh",
+      "ring": "Avalie",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=53"
+    },
+    {
+      "name": "OpenResearch CLI (orx)",
+      "ring": "Avalie",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=53"
+    },
+    {
+      "name": "Safe Chain",
+      "ring": "Avalie",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=53"
+    },
+    {
+      "name": "Swamp",
+      "ring": "Avalie",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=54"
+    },
+    {
+      "name": "Vale",
+      "ring": "Avalie",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=54"
+    },
+    {
+      "name": "Varlock",
+      "ring": "Avalie",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=55"
+    },
+    {
+      "name": "zizmor",
+      "ring": "Avalie",
+      "quadrant": "Ferramentas",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=55"
+    },
+    {
+      "name": "Open Data Contract Standard (ODCS)",
+      "ring": "Adote",
+      "quadrant": "Linguagens e Frameworks",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=57"
+    },
+    {
+      "name": "BoTorch",
+      "ring": "Experimente",
+      "quadrant": "Linguagens e Frameworks",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=57"
+    },
+    {
+      "name": "Langchain Deep Agents",
+      "ring": "Experimente",
+      "quadrant": "Linguagens e Frameworks",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=57"
+    },
+    {
+      "name": "Kagent",
+      "ring": "Experimente",
+      "quadrant": "Linguagens e Frameworks",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=58"
+    },
+    {
+      "name": "OpenFGA",
+      "ring": "Experimente",
+      "quadrant": "Linguagens e Frameworks",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=58"
+    },
+    {
+      "name": "Presidio",
+      "ring": "Experimente",
+      "quadrant": "Linguagens e Frameworks",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=58"
+    },
+    {
+      "name": "Promptfoo",
+      "ring": "Experimente",
+      "quadrant": "Linguagens e Frameworks",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=59"
+    },
+    {
+      "name": "Apple Core AI",
+      "ring": "Avalie",
+      "quadrant": "Linguagens e Frameworks",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=59"
+    },
+    {
+      "name": "CALM",
+      "ring": "Avalie",
+      "quadrant": "Linguagens e Frameworks",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=59"
+    },
+    {
+      "name": "Hindsight",
+      "ring": "Avalie",
+      "quadrant": "Linguagens e Frameworks",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=60"
+    },
+    {
+      "name": "Quint",
+      "ring": "Avalie",
+      "quadrant": "Linguagens e Frameworks",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=60"
+    },
+    {
+      "name": "SolidJS",
+      "ring": "Avalie",
+      "quadrant": "Linguagens e Frameworks",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=60"
+    },
+    {
+      "name": "spartan/ui",
+      "ring": "Avalie",
+      "quadrant": "Linguagens e Frameworks",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=61"
+    },
+    {
+      "name": "TLA+",
+      "ring": "Avalie",
+      "quadrant": "Linguagens e Frameworks",
+      "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_pt.pdf#page=61"
+    }
+  ]
+}

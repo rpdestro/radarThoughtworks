@@ -51,7 +51,10 @@ def discover():
 
 
 def parse_pdf(path, source):
-    raw = subprocess.check_output(["pdftotext", "-raw", str(path), "-"], text=True, timeout=60)
+    # O modo -raw do Poppler 26 remove os espaços dos títulos em negrito ("1.Sandboxingdeagentes");
+    # o modo padrão preserva os títulos, mas intercala as colunas do índice.
+    raw = subprocess.check_output(["pdftotext", "-enc", "UTF-8", "-eol", "unix", str(path), "-"],
+                                  text=True, encoding="utf-8", timeout=60)
     pages = raw.split("\f")
     cover = pages[0]
     edition = re.search(r"Volume\s+(\d+)\s*\n\s*([^\n]+)", cover, re.I)
@@ -64,7 +67,7 @@ def parse_pdf(path, source):
         lines = {line.strip() for line in page.splitlines()}
         matches = list(ARTICLE.finditer(page))
         if not items and not matches and set(RINGS).issubset(lines):
-            numbers = [int(match) for match in re.findall(r"(?m)^(\d{1,3})\. \S", page)]
+            numbers = sorted(int(match) for match in re.findall(r"(?m)^(\d{1,3})\.", page))
             if (len(numbers) >= 10 and numbers[0] == len(index_ids) + 1
                     and numbers == list(range(numbers[0], numbers[-1] + 1))):
                 index_ids.extend(numbers)

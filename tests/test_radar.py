@@ -7,7 +7,7 @@ from pathlib import Path
 import shutil
 from tempfile import TemporaryDirectory
 import unittest
-from unittest.mock import patch
+from unittest.mock import call, patch
 from urllib.error import URLError
 
 import radar
@@ -43,8 +43,15 @@ def html_fixture(slug, number, name, ring="Adopt", volume=36):
 
 class PDFTests(unittest.TestCase):
     def test_pdf_keeps_names_and_classifies_by_index_and_articles(self):
-        with patch.object(radar, "pdf_text", side_effect=pdf_fixture()):
-            edition = radar.parse_pdf(Path("radar.pdf"), SOURCE)
+        path = Path("radar.pdf")
+        with patch.object(radar.subprocess, "check_output", side_effect=pdf_fixture()) as extract:
+            edition = radar.parse_pdf(path, SOURCE)
+        command = ["pdftotext", "-enc", "UTF-8", "-eol", "unix"]
+        options = {"text": True, "encoding": "utf-8", "timeout": 60}
+        self.assertEqual(extract.call_args_list, [
+            call([*command, str(path), "-"], **options),
+            call([*command, "-layout", "-l", "1", str(path), "-"], **options),
+        ])
         self.assertEqual(edition["volume"], 36)
         self.assertEqual([item["quadrant"] for item in edition["items"]], list(radar.QUADRANTS))
         self.assertEqual(edition["items"][0]["url"], SOURCE + "#page=2")

@@ -40,11 +40,11 @@ Configure `RADAR_AI_URL` com a URL completa de um endpoint compatível com Chat 
 
 ## Atualização semanal no GitHub Actions
 
-O workflow **Atualizar Radar** roda toda segunda-feira às 11h17 UTC, 8h17 em São Paulo, pela branch padrão do repositório. Também pode ser iniciado em **Actions → Atualizar Radar → Run workflow**. A rotina executa os testes, instala o Poppler e roda o coletor. Após uma coleta válida, o workflow publica no mesmo commit os volumes novos e as alterações em `web/radar.json` e `web/relatorio.md`.
+O workflow **Atualizar Radar** roda toda segunda-feira às 11h17 UTC, 8h17 em São Paulo, pela branch padrão do repositório. Também pode ser iniciado em **Actions → Atualizar Radar → Run workflow**. A rotina executa os testes, instala o Poppler e roda o coletor. Quando a coleta gera mudanças, o workflow envia os volumes novos e os arquivos `web/radar.json` e `web/relatorio.md` para a branch `automacao/atualizar-radar`. Ele abre um PR para a branch padrão ou atualiza o PR aberto dessa branch. Sem mudanças, a execução termina sem abrir um PR.
 
 Em repositórios públicos, o GitHub pode desativar o agendamento após 60 dias sem atividade. Nesse caso, reative o workflow em **Actions**. Um repositório privado conectado ao Render também pode servir o painel por um link público. [Regras do agendamento](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/disable-and-enable-workflows)
 
-As regras da branch padrão precisam aceitar o push do GitHub Actions. Uma falha de coleta ou um conflito de push encerra a execução e preserva a versão publicada. Se o Render estiver ligado à mesma branch com deploy automático a cada commit, o site pode acompanhar essas atualizações.
+A criação do PR depende da opção **Allow GitHub Actions to create and approve pull requests** nas configurações do repositório. Se o GitHub mostrar **Approve workflows to run** no PR, alguém com acesso de escrita precisa autorizar a execução da suíte. A versão publicada é atualizada após o merge. Se o Render estiver ligado à branch padrão com deploy automático, o merge também dispara o deploy.
 
 ## Publicar na web
 

@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write
 
 concurrency:
   group: atualizar-radar
@@ -28,7 +29,11 @@ jobs:
           sudo apt-get install -y poppler-utils
       - name: Coletar edições oficiais
         run: python3 radar.py
-      - name: Publicar alterações
+      - name: Abrir ou atualizar PR com os dados
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE_BRANCH: ${{ github.event.repository.default_branch }}
+          UPDATE_BRANCH: automacao/atualizar-radar
         shell: bash
         run: |
           git add -- 'data/volume-*.json' web/radar.json web/relatorio.md
@@ -36,7 +41,28 @@ jobs:
             echo "Os dados publicados já estão atualizados."
             exit 0
           fi
-          git -c user.name='github-actions[bot]' \
-            -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
-            commit -m 'Atualizar dados do Technology Radar'
-          git push origin "HEAD:${GITHUB_REF}"
+
+          ref="refs/heads/$UPDATE_BRANCH"
+          remote_ref=$(git ls-remote --refs origin "$ref")
+          previous=""
+          if [[ -n "$remote_ref" ]]; then
+            git fetch --no-tags origin "$ref"
+            previous=$(git rev-parse FETCH_HEAD)
+          fi
+
+          if [[ -z "$previous" ]] || ! git diff --cached --quiet "$previous"; then
+            git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'Atualizar dados do Technology Radar'
+            git push --force-with-lease="$ref:$previous" origin "HEAD:$ref"
+          fi
+
+          pr=$(gh pr list --base "$BASE_BRANCH" --head "$UPDATE_BRANCH" \
+            --state open --json url --jq '.[0].url // empty')
+          if [[ -n "$pr" ]]; then
+            echo "PR da atualização: $pr"
+          else
+            gh pr create --base "$BASE_BRANCH" --head "$UPDATE_BRANCH" \
+              --title 'Atualizar dados do Technology Radar' \
+              --body 'Atualização gerada pelo workflow Atualizar Radar com dados das edições oficiais.'
+          fi
